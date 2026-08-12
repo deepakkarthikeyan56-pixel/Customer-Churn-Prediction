@@ -1,6 +1,6 @@
-# Customer Churn Prediction System
+# Customer-Churn-Prediction
 
-AI-powered web application for predicting customer churn using machine learning algorithms.
+AI-powered web application for predicting customer churn using machine learning algorithms. Deployable to Render (free cloud hosting) — see `render.yaml` and `Procfile`.
 
 ## Tech Stack
 
